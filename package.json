@@ -1,0 +1,16 @@
+{
+  "name": "quoteround",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Collect and compare vendor quotes. Claude writes the RFQ, QuoteRound runs the process.",
+  "scripts": { "start": "node src/server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^12.0.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "zod": "^4.0.0"
+  }
+}
