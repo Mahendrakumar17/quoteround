@@ -16,5 +16,5 @@ services:
       - key: SESSION_SECRET
         generateValue: true
       - key: BASE_URL
-        sync: false
+        value: https://quoteround.onrender.com
 

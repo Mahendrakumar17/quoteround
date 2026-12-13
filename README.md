@@ -10,9 +10,9 @@ and lets you edit everything by hand. Later you ask Claude, *"compare the quotes
 ## Try it (reviewers)
 | | |
 |---|---|
-| Live app | `<YOUR_URL>` |
+| Live app | https://quoteround.onrender.com |
 | Test login | `demo@quoteround.app` / `demo1234` |
-| MCP link | `<YOUR_URL>/mcp/<key>` : log in, open **Connect Claude**, copy your personal link |
+| MCP link | `https://quoteround.onrender.com/mcp/<key>` : log in, open **Connect Claude**, copy your personal link |
 
 ### Connect to Claude (about 1 minute)
 1. Claude → **Settings → Connectors → Add custom connector**
